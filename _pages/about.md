@@ -25,6 +25,8 @@ In publications marked with '**\*\***', authors are ordered alphabetically, as a
 
 ### Conference papers
 
++ [**Answering Conjunctive Queries with Aggregations under Updates.**](/) <br> **Qichen Wang** and Xiao Hu **\*\***. <br> International Conference on Database Theory (**ICDT**), 2027. To appear.  
+
 + [**ObliGraph: Graph Pattern Query Processing with Full and Differential Obliviousness.**](/publication/VLDB2027) <br> Lyu Xu, Xinyi Zhang and **Qichen Wang**. <br> International Conference on Very Large Data Bases (**VLDB**), 2027. To appear.
 
 + [**Towards Parameterized Hardness on Maintaining Conjunctive Queries**](/publication/PODS20262) <br> **Qichen Wang**. <br> ACM Symposium on Principles of Database Systems (**PODS**), May 2026. 
@@ -79,7 +81,7 @@ In publications marked with '**\*\***', authors are ordered alphabetically, as a
 
 ## Services
 
-+ **Associate Editor**: SIGMOD 2028, SIGKDD 2027 (D&B Track)
++ **Associate Editor**: SIGMOD 2028, SIGKDD 2027 (D&B Track), DASFAA 2027
 + **Proceedings/Publicity Chairs**: PODS 2027
 + **PC Member**: SIGMOD 2026-2027, ICDT 2027, VLDB 2024/2027, CCS 2024, CIKM 2024-2025
 + **Journal Review Board**: ACM Transactions On Database Systems (TODS)
